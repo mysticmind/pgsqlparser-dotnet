@@ -33,6 +33,7 @@ export default defineConfig({
       { text: 'Guide', link: '/guide/getting-started', activeMatch: '^/guide/(?!whats-new|license)' },
       { text: "What's new", link: '/guide/whats-new' },
       { text: 'NuGet', link: 'https://www.nuget.org/packages/pgsqlparser' },
+      { text: 'Sponsor', link: 'https://github.com/sponsors/mysticmind' },
     ],
     sidebar: [
       { text: 'Guide', items: guide },
@@ -50,7 +51,10 @@ export default defineConfig({
       pattern: 'https://github.com/mysticmind/pgsqlparser-dotnet/edit/main/docs/:path',
       text: 'Edit this page on GitHub',
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/mysticmind/pgsqlparser-dotnet' }],
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/mysticmind/pgsqlparser-dotnet' },
+      { icon: 'githubsponsors', link: 'https://github.com/sponsors/mysticmind', ariaLabel: 'Sponsor on GitHub' },
+    ],
     footer: {
       message: 'Released under the MIT License.',
       copyright: 'Copyright (c) 2026 Babu Annamalai',

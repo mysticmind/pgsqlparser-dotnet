@@ -17,6 +17,9 @@ Native libraries are included for Linux (glibc and musl), macOS and Windows on x
 
 **Documentation: [mysticmind.github.io/pgsqlparser-dotnet](https://mysticmind.github.io/pgsqlparser-dotnet/)**
 
+If PgSqlParser has saved you time, please consider sponsoring me on GitHub.<br>
+<a href="https://github.com/sponsors/mysticmind" target="_blank"><img height="30" style="border:0px;height:36px;" src="https://img.shields.io/static/v1?label=GitHub Sponsor&message=%E2%9D%A4&logo=GitHub" border="0" alt="GitHub Sponsor" /></a>
+
 For background on why a query's parse tree is useful, see [pg_query 2.0: The easiest way to parse Postgres queries](https://pganalyze.com/blog/pg-query-2-0-postgres-query-parser).
 
 ## Installation
