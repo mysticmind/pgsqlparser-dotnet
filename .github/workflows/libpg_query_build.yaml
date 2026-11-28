@@ -42,7 +42,7 @@ jobs:
           - os: macos-15-intel
             artifacts_path: "artifacts/osx-x64"
             macos_target: "10.15"
-          - os: macos-14
+          - os: macos-15
             artifacts_path: "artifacts/osx-arm64"
             macos_target: "11.0"
       fail-fast: false
