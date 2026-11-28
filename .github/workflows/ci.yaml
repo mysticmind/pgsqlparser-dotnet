@@ -114,11 +114,14 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+      # The runner's newest SDK does the build (.NET 11 on current images), and from .NET 11 a Debug
+      # build writes a runtimeconfig.dev.json for hot reload. The .NET 8 test runner (VSTest 17.11)
+      # then expects probing paths in that file and crashes, so turn the file off.
       - name: Build tests for the target
         run: |
           case "$(uname -m)" in x86_64) arch=x64 ;; aarch64) arch=arm64 ;; esac
           dotnet build src/PgSqlParser.Tests/PgSqlParser.Tests.csproj -f net8.0 \
-            -p:PlatformRID=${{ matrix.target.rid_os }}-$arch
+            -p:PlatformRID=${{ matrix.target.rid_os }}-$arch -p:GenerateRuntimeConfigDevFile=false
       - name: Run tests in ${{ matrix.target.image }}
         run: |
           docker run --rm -v "$PWD":/work -w /work -e DOTNET_CLI_TELEMETRY_OPTOUT=1 \
